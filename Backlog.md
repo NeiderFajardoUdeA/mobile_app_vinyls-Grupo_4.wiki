@@ -1,3 +1,5 @@
+# Historias de usuario
+
 | ID | Nombre | Resumen |
 |----|--------|---------|
 | HU01 | Consultar catálogo de álbunes | Como usuario visitante quiero navegar en el catálogo de los álbunes para scoger los que más me interesan |
