@@ -1,7 +1,7 @@
 ### Reuniones de equipo
 
 | Semana | Link |
-|--------------|
+|--------|------|
 | Semana I | https://uniandes-my.sharepoint.com/:v:/g/personal/d_andrades_uniandes_edu_co/EcvKafH44ZxLqkzdlQ65ooIBem578Qabi7DeyD-4aoIzhQ | 
 | Semana II |  |
 | Semana III |  | 
