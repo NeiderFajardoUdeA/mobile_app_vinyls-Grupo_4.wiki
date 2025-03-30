@@ -16,7 +16,9 @@
 |-------------------------|--------------------------------|--------------------------------| 
 | HU08-1 | Diseñar la interfaz para asociación de tracks. | Crear el diseño de la vista basado en los mockups que permita agregar, ordenar y revisar los tracks asociados a un álbum.
 | HU08-2 | Implementar el servicio para asociar tracks | Implementar el servicio backend que reciba la información de los tracks y asocie dichos datos al álbum seleccionado, validando la integridad de la información. |
-| HU08-3 | Integrar la interfaz con el Servicio | Conectar la interfaz de usuario con el servicio para que la asociación se realice en tiempo real y se actualice la vista del álbum. |
+| HU08-3 | Realizar pruebas unitarias del servicio para asociar tracks con un álbum. | Realizar pruebas unitarias del servicio para asegurarme de que la lógica de asociación de tracks funcione correctamente y que los datos se validen antes de ser almacenados en la base de datos. |
+| HU08-4 | Integrar la interfaz con el Servicio | Conectar la interfaz de usuario con el servicio para que la asociación se realice en tiempo real y se actualice la vista del álbum. |
+| HU08-5 | Realizar pruebas manuales de integración para asociar tracks con un álbum. | Realizar pruebas manuales para verificar que la interfaz de usuario funcione correctamente con el servicio al asociar tracks a un álbum, y que los datos se actualicen correctamente. |
 
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
