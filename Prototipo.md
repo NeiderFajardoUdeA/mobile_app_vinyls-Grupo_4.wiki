@@ -1,1 +1,1 @@
-Consulte el prototipo navegable completo en el siguiente [Link del Prototipo](https://www.figma.com/proto/DvgtfSgOavIYmjJPuJBtQw/Vinilos-M%C3%B3vil?node-id=17-147&p=f&t=mHYPEyScQJnEhPBS-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1)
+Consulte el prototipo navegable completo en el siguiente: [Link del Prototipo](https://www.figma.com/proto/DvgtfSgOavIYmjJPuJBtQw/Vinilos-M%C3%B3vil?node-id=17-147&p=f&t=mHYPEyScQJnEhPBS-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1)
