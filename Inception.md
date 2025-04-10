@@ -10,3 +10,8 @@
 | [HU06](HU06) | Consultar la información detallada de coleccionistas | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | Las tareas se encuentran en el enlace del ID de la Historia de Usuario.  | 5 | Release 3 |
 | [HU07](HU07) | Crear álbum | Como coleccionista quiero agregar un álbum al listado. | Las tareas se encuentran en el enlace del ID de la Historia de Usuario.  | 5 | Release 3 |
 | [HU08](HU08) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. | Las tareas se encuentran en el enlace del ID de la Historia de Usuario.  | 3 | Release 3 |
+
+# Retropesctiva
+| Link |
+|------|
+| https://miro.com/app/board/uXjVIF3qtKY=/?share_link_id=543724589667 |
