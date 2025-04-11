@@ -1,6 +1,5 @@
 #### Documentación
 * [Prototipo](Prototipo)
-* [Arquitectura](Arquitectura)
 ------------
 #### Inception
 * [Inception](Inception)
