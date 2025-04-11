@@ -4,7 +4,7 @@
 |--------|------|----------------|
 | Semana I | https://uniandes-my.sharepoint.com/:v:/g/personal/d_andrades_uniandes_edu_co/EcvKafH44ZxLqkzdlQ65ooIBem578Qabi7DeyD-4aoIzhQ | Miércoles 7:30 - 8:30 pm |
 | Semana II | https://uniandes-my.sharepoint.com/:v:/g/personal/d_andrades_uniandes_edu_co/EQq_F4JvfFtBgjOqZh4H0JIB_P0vsqKjQX9crY3PlA863Q | Miércoles 7:30 - 8:30 pm |
-| Semana III |  | Jueves 8:00 - 9:00 pm |
+| Semana III | https://uniandes-my.sharepoint.com/:v:/g/personal/d_andrades_uniandes_edu_co/EQijBLc0ykdFo1eVC77NO80BpjDySMkPyb4WTOAW6Nop6w | Jueves 8:00 - 9:50 pm |
 | Semana IV |  | Miércoles 7:30 - 8:30 pm | 
 | Semana V |  | Miércoles 7:30 - 8:30 pm | 
 | Semana VI |  | Miércoles 7:30 - 8:30 pm |
