@@ -24,29 +24,73 @@ Esta capa incluye 4 componentes descritos a continuación:
 
 **Listado VM:** Dependiendo del parámetro que reciba de la Vista Listado, obtiene de la capa Modelo un arreglo de objetos que pueden de la clase Album, Artista, Coleccionista o Track y lo envía a la Vista Listado.
 
-**Detalle VM:**
+**Detalle VM:** Obtiene del modelo un objeto de la clase album, artista o coleccionista y lo envía al componente Vista Detalle para su representación gráfica.
 
-**Crear VM:**
+**Crear VM:** Obtiene de la vista un objeto de la clase album y track y lo envía al modelo para su persistencia.
 
 ### Capa Modelo
 
+**Modelos:** Contiene la declaración de las clases a trabajar en la estructura del Kotlin
+
+**Repository:** Contiene la lógica de las consultas remitidas al backend para retornar listados u objetos al viewmodel
+
+**Service Adapter:** Contiene la lógica de la conexión de la app con el backend
+
 ## Implementación de la arquitectura con Android Studio
+
+Para desarrollar la aplicación en Android Studio se seguirá la estructura base para aplicaciones compuestas de la aplicación.
+
+Dicha estructura tiene un directorio `src/main/java/com/moviles/vinilos` que fue creado para ingresar ordenadamente los componentes descritos en la arquitectura. Las carpetas son `model`, `ui` y `viewmodel`.
+
+![image](https://github.com/user-attachments/assets/944ce7c2-c816-4c81-ae83-1467078a6fde)
+
 
 ## Implementación de los componentes de arquitectura en las Historias de Usuario
 
 A continuación se relacionan la funcionalidades esperadas de cada componente al finalizar cada una de las historias de usuario de acuerdo a la planeación del proyecto
 
+### Sprint 1
+
+|Componente| HU01 | HU02 | 
+|-------|-----|----|
+| Home | Contiene un botón de navegación llamado "álbumes" que navega a la vista listado | |
+| Vista Listado | Despliega el listado de álbumes | |
+| Vista Detalle | | |
+| Vista Crear  | | | 
+| Listado VM | Obtiene el listado de álbumes | | 
+| Detalle VM | | | 
+| Crear VM | | | 
+| Modelos | Contiene la clase álbum | | 
+| Repositorio | Contiene la lógica de consulta de álbumes | | 
+| Service Adapter | Contiene la lógica de conexión con el backend | | 
+
+### Sprint 2
+
 |Componente| HU01 | HU02 | HU03 | HU04 | HU05 | HU06 | HU07 | HU08 |
 |-------|-----|----|---|---|--|--|--|--|
 | Home | | | | | | | 
-| Vista Listado | | | | | | | 
+| Vista Listado |  | | | | | | 
 | Vista Detalle | | | | | | | 
 | Vista Crear  | | | | | | | 
-| Listado VM | | | | | | | 
+| Listado VM |  | | | | | | 
 | Detalle VM | | | | | | | 
 | Crear VM | | | | | | | 
 | Modelos | | | | | | | 
 | Repositorio | | | | | | | 
 | Service Adapter | | | | | | | 
 
+### Sprint 3
+
+|Componente| HU01 | HU02 | HU03 | HU04 | HU05 | HU06 | HU07 | HU08 |
+|-------|-----|----|---|---|--|--|--|--|
+| Home |  | | | | | | 
+| Vista Listado |  | | | | | | 
+| Vista Detalle | | | | | | | 
+| Vista Crear  | | | | | | | 
+| Listado VM |  | | | | | | 
+| Detalle VM | | | | | | | 
+| Crear VM | | | | | | | 
+| Modelos | | | | | | | 
+| Repositorio | | | | | | | 
+| Service Adapter | | | | | | | 
 
