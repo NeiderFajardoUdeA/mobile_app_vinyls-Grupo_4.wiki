@@ -55,9 +55,9 @@ A continuación se relacionan la funcionalidades esperadas de cada componente al
 |-------|-----|----|
 | Home | Contiene un botón de navegación llamado "álbumes" que navega a la vista listado | |
 | Vista Listado | Despliega el listado de álbumes | |
-| Vista Detalle | | |
+| Vista Detalle | | Despliega el detalle del objeto álbum |
 | Vista Crear  | | | 
-| Listado VM | Obtiene el listado de álbumes | | 
+| Listado VM | Obtiene un arreglo de álbumes del modelo y lo remite a la vista | | 
 | Detalle VM | | | 
 | Crear VM | | | 
 | Modelos | Contiene la clase álbum | | 
