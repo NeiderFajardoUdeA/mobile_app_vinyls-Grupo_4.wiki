@@ -61,7 +61,7 @@ A continuación se relacionan la funcionalidades esperadas de cada componente al
 | Activity ListAlbum | Despliega el listado de álbumes | |
 | Activity Album Detalle | | Despliega el detalle del objeto álbum |
 | Activity Album Crear  | | | 
-| Album View Model | Obtiene un arreglo de álbumes del modelo y lo remite a la vista | Realiza el llamado a un objeto de tipo álbum a partir de las interacciones del usuario con la vista. | 
+| Album View Model | Obtiene un arreglo de álbumes del modelo y lo remite a la vista | Realiza la consulta de objeto de tipo álbum en el modelo a partir de las interacciones del usuario con la vista, remite a la vista el objeto consultado. | 
 | Album Model | Contiene la clase álbum | | 
 | Album Repository | Contiene la lógica de consulta de álbumes | | 
 | Album Service Adapter | Contiene la lógica de conexión con el backend | | 
