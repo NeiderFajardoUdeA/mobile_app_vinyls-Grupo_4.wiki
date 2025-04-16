@@ -28,11 +28,16 @@ Esta capa incluye los componentes descritos a continuación:
 
 ### Capa Modelo
 
-**Modelos:** Contiene las clases definidas dentro de nuestro modelo de dominio, definiendo el comportamiento y los atributos necesarios para la apliacación.
+**Modelos:** Contiene las clases definidas dentro de nuestro modelo de dominio, definiendo el comportamiento y los atributos necesarios para la aplicación.
 
 **Repository:** Contiene la lógica de las consultas remitidas al backend para retornar listados u objetos al viewmodel.
 
 **Service Adapter:** Este componente nos ayuda a abstraer la comunicación con fuentes externas para obtener información, en este caso, con la API definida para el proyecto.
+
+
+## Diagrama de componentes
+![Arquitectura-Componentes drawio](https://github.com/user-attachments/assets/b3610acf-a8f3-4dfb-9ef2-3b611755c22c)
+
 
 ## Implementación de la arquitectura con Android Studio
 
