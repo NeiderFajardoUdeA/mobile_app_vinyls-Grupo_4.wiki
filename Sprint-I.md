@@ -1,6 +1,7 @@
 # Arquitectura de la aplicación
 
 ## Modelo de Datos
+Acá se presenta el diagrama de datos:
 
 ## Arquitectura Funcional
 
