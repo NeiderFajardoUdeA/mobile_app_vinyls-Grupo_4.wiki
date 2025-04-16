@@ -12,13 +12,13 @@ Se propone una arquitectura por capas siguiendo el patrón MVVM, como se muestra
 
 ### Capa de Vistas
 
-Esta capa incluye los componentes descritos a continuación: 
+Los principales componentes de esta capa, que serán trabajados durante este sprint son: 
 
-**Home:** Debe contener los elementos que componen la vista principal de la aplicación de acuerdo a lo planteado en el prototipo.
+**Main Activity:** Debe contener los elementos que componen la vista principal de la aplicación de acuerdo a lo planteado en el prototipo.
 
-**Actividad Lista Albúm:** Interfaz gráfica para mostrar un listado de álbumes al usuario. Debe tener componentes reutilizables para poder listar diferentes tipos de elementos sin tener que repetir código común entre estos.
+**Activity Lista Albúm:** Interfaz gráfica para mostrar un listado de álbumes al usuario. Debe tener componentes reutilizables para poder listar diferentes tipos de elementos sin tener que repetir código común entre estos.
 
-**Actividad Albúm Detalle:** Interfaz gráfica para mostrar detalles de un objeto de la clase album. Debe ser adaptable dependiendo del objeto que esté mostrando.
+**Activity Albúm Detalle:** Interfaz gráfica para mostrar detalles de un objeto de la clase album. Debe ser adaptable dependiendo del objeto que esté mostrando.
 
 **Actividad Crear Albúm:** Interfaz gráfica para crear un objeto de la clase album.
 
@@ -57,16 +57,14 @@ A continuación se relacionan la funcionalidades esperadas de cada componente al
 
 |Componente| HU01 | HU02 | 
 |-------|-----|----|
-| Home | Contiene un botón de navegación llamado "álbumes" que navega a la vista listado | |
-| Vista Listado | Despliega el listado de álbumes | |
-| Vista Detalle | | Despliega el detalle del objeto álbum |
-| Vista Crear  | | | 
-| Listado VM | Obtiene un arreglo de álbumes del modelo y lo remite a la vista | | 
-| Detalle VM | | | 
-| Crear VM | | | 
-| Modelos | Contiene la clase álbum | | 
-| Repositorio | Contiene la lógica de consulta de álbumes | | 
-| Service Adapter | Contiene la lógica de conexión con el backend | | 
+| Main Activity| Contiene un botón de navegación llamado "álbumes" que navega a la vista listado | |
+| Activity ListAlbum | Despliega el listado de álbumes | |
+| Activity Album Detalle | | Despliega el detalle del objeto álbum |
+| Activity Album Crear  | | | 
+| Album View Model | Obtiene un arreglo de álbumes del modelo y lo remite a la vista | Realiza el llamado a un objeto de tipo álbum a partir de las interacciones del usuario con la vista. | 
+| Album Model | Contiene la clase álbum | | 
+| Album Repository | Contiene la lógica de consulta de álbumes | | 
+| Album Service Adapter | Contiene la lógica de conexión con el backend | | 
 
 # Estrategia de pruebas
 
