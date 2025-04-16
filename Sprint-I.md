@@ -68,4 +68,4 @@ A continuación se relacionan la funcionalidades esperadas de cada componente al
 
 # Estrategia de pruebas
 
-La estrategia de pruebas está en el siguiente documento: ![enlace](https://uniandes-my.sharepoint.com/:w:/g/personal/d_andrades_uniandes_edu_co/EcKSMwtkNfVCh-Y1juC8MNcBUrPIuXqljHuklXnD2tISqg)
+La estrategia de pruebas está en el siguiente documento: https://uniandes-my.sharepoint.com/:w:/g/personal/d_andrades_uniandes_edu_co/EcKSMwtkNfVCh-Y1juC8MNcBUrPIuXqljHuklXnD2tISqg
