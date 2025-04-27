@@ -4,7 +4,7 @@
 Acá se presenta el diagrama de datos:
 ![Arquitectura-Clases drawio](https://github.com/user-attachments/assets/f480027b-ada0-4d25-b6c3-61b27e6a2557)
 
-## Arquitectura Funcional
+## Diagramas de paquetes
 
 Se propone una arquitectura por capas siguiendo el patrón MVVM, como se muestra en el siguiente diagrama: 
 
