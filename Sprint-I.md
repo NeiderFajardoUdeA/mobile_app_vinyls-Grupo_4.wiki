@@ -68,7 +68,7 @@ A continuación se relacionan la funcionalidades esperadas de cada componente al
 
 # Estrategia de pruebas
 
-La estrategia de pruebas está en el siguiente documento: https://uniandes-my.sharepoint.com/:w:/g/personal/d_andrades_uniandes_edu_co/EcKSMwtkNfVCh-Y1juC8MNcBUrPIuXqljHuklXnD2tISqg
+La estrategia de pruebas está en el siguiente documento: [estrategia_pruebas.pdf](https://github.com/user-attachments/files/19931325/estrategia_pruebas.pdf)
 
 # Resultados Estrategia de pruebas
 Para la suite de pruebas desarrollada, el objetivo principal fue validar la funcionalidad de las historias de usuario Consultar catálogo de álbumes y Consultar información detallada de un álbum. En particular, se buscó verificar el comportamiento de los botones, la lógica de la aplicación y la correcta obtención de información desde el backend.
