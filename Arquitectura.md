@@ -1,12 +1,15 @@
 # Arquitectura de la aplicación
 
-## Modelo de Datos
+## Diagrama de clases
+![Arquitectura-Clases drawio](https://github.com/user-attachments/assets/9a5512f5-2458-41ea-9f9d-93eb9b622a86)
 
-## Arquitectura Funcional
+
+## Diagrama de paquetes
 
 Se propone una arquitectura por capas siguiendo el patrón MVVM, como se muestra en el siguiente diagrama: 
 
-![Arquitectura drawio](https://github.com/user-attachments/assets/92eaf1f2-7137-4fc9-9bc4-a9159307a713)
+![Arquitectura-Paquetes drawio](https://github.com/user-attachments/assets/9c62a927-8056-4e2b-8c38-d3d57a035668)
+
 
 
 ### Capa de Vistas
