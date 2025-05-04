@@ -56,15 +56,16 @@ Para las pruebas manuales, la aplicación se desplegó localmente y se ejecutaro
 
 **Pruebas Manuales**
 
-En el siguiente [enlace](https://uniandes-my.sharepoint.com/:f:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/[pruebas_manuales](https://uniandes-my.sharepoint.com/:f:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/pruebas_manuales?csf=1&web=1&e=Yjgcbh)?csf=1&web=1&e=Yjgcbh) se encuentran los videos de las pruebas manuales. Para este Sprint se manejaron los escenarios de prueba 9 hasta el 21.
+En el siguiente [Enlace](https://uniandes-my.sharepoint.com/:f:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/pruebas_manuales?csf=1&web=1&e=gEMXoE) se encuentran los videos de las pruebas manuales. Para este Sprint se manejaron los escenarios de prueba 9 hasta el 21.
 
 **Pruebas Automatizadas**
 
 Para las pruebas automatizadas se presentan dos videos que muestran la ejecución de dichas pruebas desde la versión del aplicativo en desarrollo. 
 Las pruebas automatizadas cubren los escenarios de pruebas 9 a 24. 
 
-[Pruebas 9 a 16](https://uniandes-my.sharepoint.com/:v:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/[E0009-E00016.mp4](https://uniandes-my.sharepoint.com/:v:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/E0009-E00016.mp4?csf=1&web=1&e=FQFFcB&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)?csf=1&web=1&e=FQFFcB&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D).
-[Pruebas 17 a 24](https://uniandes-my.sharepoint.com/:v:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/[E0017-E0024.mp4](https://uniandes-my.sharepoint.com/:v:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/E0017-E0024.mp4?csf=1&web=1&e=dliccc&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)?csf=1&web=1&e=dliccc&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D).
+[Pruebas 9 a 16](https://uniandes-my.sharepoint.com/:v:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/E0009-E00016.mp4?csf=1&web=1&e=MwNONe&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
+[Pruebas 17 a 24](https://uniandes-my.sharepoint.com/:v:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/E0017-E0024.mp4?csf=1&web=1&e=dliccc&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 Como se evidenció en los videos, tanto las pruebas manuales como las automatizadas fueron completamente exitosas. No se detectaron errores en las historias de usuario desarrolladas y todos los componentes creados funciones ya que redirigen y se comportan como lo esperado. Si bien en algunas pruebas se utilizaron tiempos de espera, estos fueron breves, lo que demuestra que la aplicación responde de manera eficiente al presentar y renderizar la información al cliente.
 
