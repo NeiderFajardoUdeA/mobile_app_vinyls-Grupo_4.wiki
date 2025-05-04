@@ -8,37 +8,33 @@ Acá se presenta el diagrama de datos:
 
 Se propone una arquitectura por capas siguiendo el patrón MVVM, como se muestra en el siguiente diagrama: 
 
-![Arquitectura drawio](https://github.com/user-attachments/assets/92eaf1f2-7137-4fc9-9bc4-a9159307a713)
+![Arquitectura-Paquetes drawio (1)](https://github.com/user-attachments/assets/08a7129b-e268-4d1b-b9d8-5ce09c57ed31)
 
 ### Capa de Vistas
 
-Los principales componentes de esta capa, que serán trabajados durante este sprint son: 
+Siguiendo la lógica de arquitectura propuesta durante el sprint I, se replicó el patrón de componentes Activity ListaAlbum y Fragments AlbumList y AlbumDetail. Tanto para el listado de artistas como para el de coleccionistas, como se muestra en el diagrama anterior. 
 
-**Main Activity:** Debe contener los elementos que componen la vista principal de la aplicación de acuerdo a lo planteado en el prototipo.
+En ese orden de ideas, los componentes construidos durante este sprint son: 
 
-**Activity Lista Albúm:** Interfaz gráfica para mostrar un listado de álbumes al usuario. Debe tener componentes reutilizables para poder listar diferentes tipos de elementos sin tener que repetir código común entre estos.
+- Activity ListArtist
+- Fragment ArtistList
+- Fragment ArtistDetail
+- Activity ListCollectors
+- Fragment CollectorsList
+- Fragment CollectorDetail
 
-**Activity Albúm Detalle:** Interfaz gráfica para mostrar detalles de un objeto de la clase album. Debe ser adaptable dependiendo del objeto que esté mostrando.
-
-**Actividad Crear Albúm:** Interfaz gráfica para crear un objeto de la clase album.
+*Nota: la funcionalidad Detalle Coleccionista corresponde al Sprint III sin embargo, teniendo en cuenta la estructura de paquetes que se está manejando, el Fragment correspondiente se incluyó dentro de este sprint.* 
 
 ### Capa Vista-Modelo
 
-**AlbumViewModel:** Este componente se encarga de desacoplar la comunicación entre el modelo y la vista, permitiendo comunicar las acciones en la vista con los estados de los modelos, de esta forma, si ocurre alguna acción en la vista, el AlbumViewModel puede comunicarla al modelo para que este solamente reaccione con sus comportamientos conocidos. De igual forma, si existe algún cambio en el modelo, este es notificado a la vista por medio del ViewModel.
-
+Durante este Sprint se construyen los componentes ArtistViewModel y CollectorViewmodel, siguiendo la misma lógica vista-modelo que se trabajó para la construcción de la funcionalidad de álbumes en el sprint I.
 
 ### Capa Modelo
 
-**Modelos:** Contiene las clases definidas dentro de nuestro modelo de dominio, definiendo el comportamiento y los atributos necesarios para la aplicación.
-
-**Repository:** Contiene la lógica de las consultas remitidas al backend para retornar listados u objetos al viewmodel.
-
-**Service Adapter:** Este componente nos ayuda a abstraer la comunicación con fuentes externas para obtener información, en este caso, con la API definida para el proyecto.
-
+Se incluyen las clases **Artista **y **Coleccionista ** dentro del modelo lógico de la aplicación, Así como su implementación lógica en la capa repositorio con las clases ArtistRepository y CollectorRepository.
 
 ## Diagrama de componentes
-![Arquitectura-Componentes drawio](https://github.com/user-attachments/assets/b3610acf-a8f3-4dfb-9ef2-3b611755c22c)
-
+![Arquitectura-Componentes drawio](https://github.com/user-attachments/assets/83877398-90de-4910-be53-013f3074a916)
 
 ## Implementación de la arquitectura con Android Studio
 
@@ -48,23 +44,6 @@ Dicha estructura tiene un directorio `src/main/java/com/moviles/vinilos` que fue
 
 ![image](https://github.com/user-attachments/assets/944ce7c2-c816-4c81-ae83-1467078a6fde)
 
-
-## Implementación de los componentes de arquitectura en las Historias de Usuario
-
-A continuación se relacionan la funcionalidades esperadas de cada componente al finalizar cada una de las historias de usuario de acuerdo a la planeación del proyecto
-
-### Sprint 1
-
-|Componente| HU01 | HU02 | 
-|-------|-----|----|
-| Main Activity| Contiene un botón de navegación llamado "álbumes" que navega a la vista listado | |
-| Activity ListAlbum | Despliega el listado de álbumes | |
-| Activity Album Detalle | | Despliega el detalle del objeto álbum |
-| Activity Album Crear  | | | 
-| Album View Model | Obtiene un arreglo de álbumes del modelo y lo remite a la vista | Realiza la consulta de objeto de tipo álbum en el modelo a partir de las interacciones del usuario con la vista, remite a la vista el objeto consultado. | 
-| Album Model | Contiene la clase álbum | | 
-| Album Repository | Contiene la lógica de consulta de álbumes | | 
-| Album Service Adapter | Contiene la lógica de conexión con el backend | | 
 
 # Estrategia de pruebas
 
@@ -77,11 +56,15 @@ Para las pruebas manuales, la aplicación se desplegó localmente y se ejecutaro
 
 **Pruebas Manuales**
 
-En el siguiente [enlace](https://uniandes-my.sharepoint.com/:f:/g/personal/d_andrades_uniandes_edu_co/EqEJchpVD1NIlRMmGgYa6LQBDSa9XdyRnBlMx50KovYW8g) se encuentran los videos de las pruebas manuales.
+En el siguiente [enlace](https://uniandes-my.sharepoint.com/:f:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/[pruebas_manuales](https://uniandes-my.sharepoint.com/:f:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/pruebas_manuales?csf=1&web=1&e=Yjgcbh)?csf=1&web=1&e=Yjgcbh) se encuentran los videos de las pruebas manuales. Para este Sprint se manejaron los escenarios de prueba 9 hasta el 21.
 
 **Pruebas Automatizadas**
 
-Para las pruebas automatizadas se presenta un video el cual muestra la ejecución de dichas pruebas desde la versión del aplicativo en desarrollo. El video se encuentra en el siguiente [enlace](https://uniandes-my.sharepoint.com/:v:/g/personal/d_andrades_uniandes_edu_co/EaMR0E4bwsBBmh7yLWxXeucBumPsT8623Y-DcztzipS7bw).
+Para las pruebas automatizadas se presentan dos videos que muestran la ejecución de dichas pruebas desde la versión del aplicativo en desarrollo. 
+Las pruebas automatizadas cubren los escenarios de pruebas 9 a 24. 
+
+[Pruebas 9 a 16](https://uniandes-my.sharepoint.com/:v:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/[E0009-E00016.mp4](https://uniandes-my.sharepoint.com/:v:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/E0009-E00016.mp4?csf=1&web=1&e=FQFFcB&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)?csf=1&web=1&e=FQFFcB&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D).
+[Pruebas 17 a 24](https://uniandes-my.sharepoint.com/:v:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/[E0017-E0024.mp4](https://uniandes-my.sharepoint.com/:v:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/E0017-E0024.mp4?csf=1&web=1&e=dliccc&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)?csf=1&web=1&e=dliccc&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D).
 
 Como se evidenció en los videos, tanto las pruebas manuales como las automatizadas fueron completamente exitosas. No se detectaron errores en las historias de usuario desarrolladas y todos los componentes creados funciones ya que redirigen y se comportan como lo esperado. Si bien en algunas pruebas se utilizaron tiempos de espera, estos fueron breves, lo que demuestra que la aplicación responde de manera eficiente al presentar y renderizar la información al cliente.
 
