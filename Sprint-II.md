@@ -61,7 +61,7 @@ En el siguiente [Enlace](https://uniandes-my.sharepoint.com/:f:/r/personal/d_and
 **Pruebas Automatizadas**
 
 Para las pruebas automatizadas se presentan dos videos que muestran la ejecución de dichas pruebas desde la versión del aplicativo en desarrollo. 
-Las pruebas automatizadas cubren los escenarios de pruebas 9 a 24. 
+Las pruebas automatizadas cubren los escenarios de pruebas 9 a 24. (Los escenarios 22,23 y 24 hacen parte del sprint 3 pero se incluyeron en las pruebas automatizadas de este sprint pues, por arquitectura están mas relacionados con las funcionalidades propias de este sprint) 
 
 [Pruebas 9 a 16](https://uniandes-my.sharepoint.com/:v:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/E0009-E00016.mp4?csf=1&web=1&e=MwNONe&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
