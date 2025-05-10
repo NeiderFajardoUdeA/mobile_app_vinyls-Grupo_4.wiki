@@ -31,7 +31,7 @@ Durante este Sprint se construyen los componentes ArtistViewModel y CollectorVie
 
 ### Capa Modelo
 
-Se incluyen las clases **Artista **y **Coleccionista ** dentro del modelo lógico de la aplicación, Así como su implementación lógica en la capa repositorio con las clases ArtistRepository y CollectorRepository.
+Se incluyen las clases Artista y Coleccionista dentro del modelo lógico de la aplicación, Así como su implementación lógica en la capa repositorio con las clases ArtistRepository y CollectorRepository.
 
 ## Diagrama de componentes
 ![Arquitectura-Componentes drawio](https://github.com/user-attachments/assets/83877398-90de-4910-be53-013f3074a916)
