@@ -47,25 +47,25 @@ Dicha estructura tiene un directorio `src/main/java/com/moviles/vinilos` que fue
 
 # Estrategia de pruebas
 
-La estrategia de pruebas está en el siguiente documento: [estrategia_pruebas.pdf](https://github.com/user-attachments/files/19931325/estrategia_pruebas.pdf)
+La estrategia de pruebas está en el siguiente documento: [estrategia_pruebas.pdf]()
 
 # Resultados Estrategia de pruebas
-Para la suite de pruebas desarrollada, el objetivo principal fue validar la funcionalidad de las historias de usuario Consultar catálogo de álbumes y Consultar información detallada de un álbum. En particular, se buscó verificar el comportamiento de los botones, la lógica de la aplicación y la correcta obtención de información desde el backend.
+Para las pruebas manuales, la aplicación se desplegó localmente y se ejecutaron los escenarios completos de forma manual. En cuanto a las pruebas automatizadas, se utilizó JUnit junto con Espresso, siguiendo los patrones de diseño Page Object y la estructura Given-When-Then.
 
-Para las pruebas manuales, la aplicación se desplegó localmente y se ejecutaron los escenarios completos de forma manual. En cuanto a las pruebas automatizadas, se utilizó JUnit junto con Espresso, siguiendo los patrones de diseño **_Page Object_** y la estructura **_Given-When-Then_**.
+Para la suite de pruebas desarrollada, el objetivo principal fue validar la funcionalidad de las historias de usuario Consultar catálogo de álbumes/artistas/coleccionistas y Consultar información detallada de un álbum/artistas/coleccionista. En particular, se buscó verificar el comportamiento de los botones, la lógica de la aplicación y la correcta obtención de información desde el backend.
+
 
 **Pruebas Manuales**
+En el siguiente [enlace](https://uniandes-my.sharepoint.com/:f:/g/personal/d_andrades_uniandes_edu_co/EqEJchpVD1NIlRMmGgYa6LQBDSa9XdyRnBlMx50KovYW8g) se encuentran los videos de las pruebas manuales para la semana dos que corresponden a los escenarios E0001 – E0008.
 
-En el siguiente [Enlace](https://uniandes-my.sharepoint.com/:f:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/pruebas_manuales?csf=1&web=1&e=gEMXoE) se encuentran los videos de las pruebas manuales. Para este Sprint se manejaron los escenarios de prueba 9 hasta el 21.
+En el siguiente [enlace](https://uniandes-my.sharepoint.com/:f:/g/personal/d_andrades_uniandes_edu_co/EjRcf9YLbUtEjrbME0vhcg8BaK_cLWNo4OqXDjcPcenSRg) se encuentran los videos de las pruebas manuales para la semana tres que corresponden a los escenarios E0009 – E00024.
 
 **Pruebas Automatizadas**
+En el siguiente [enlace](https://uniandes-my.sharepoint.com/:v:/g/personal/d_andrades_uniandes_edu_co/EaMR0E4bwsBBmh7yLWxXeucBumPsT8623Y-DcztzipS7bw) se encuentra el video de las pruebas automatizadas para la semana dos que corresponden a los escenarios E0001 – E0008.
 
-Para las pruebas automatizadas se presentan dos videos que muestran la ejecución de dichas pruebas desde la versión del aplicativo en desarrollo. 
-Las pruebas automatizadas cubren los escenarios de pruebas 9 a 24. (Los escenarios 22,23 y 24 hacen parte del sprint 3 pero se incluyeron en las pruebas automatizadas de este sprint pues, por arquitectura están mas relacionados con las funcionalidades propias de este sprint) 
+En el siguiente [enlace](https://uniandes-my.sharepoint.com/:v:/g/personal/d_andrades_uniandes_edu_co/EZWZqu8snRRDvjIRU7f1LnIB4nZvgRNSq45Kf1vsJ37ynA) se encuentran los videos de las pruebas automatizadas para la semana tres que corresponden a los escenarios E0009 – E00016.
 
-[Pruebas 9 a 16](https://uniandes-my.sharepoint.com/:v:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/E0009-E00016.mp4?csf=1&web=1&e=MwNONe&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
-
-[Pruebas 17 a 24](https://uniandes-my.sharepoint.com/:v:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_II/E0017-E0024.mp4?csf=1&web=1&e=dliccc&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+En el siguiente [enlace](https://uniandes-my.sharepoint.com/:v:/g/personal/d_andrades_uniandes_edu_co/EeVmkOKLboxPhXrnJY0rtOUBefQbQglM1aYQ5-0i7i65zQ) se encuentran los videos de las pruebas automatizadas para la semana cuatro que corresponden a los escenarios E00017 – E00024.
 
 Como se evidenció en los videos, tanto las pruebas manuales como las automatizadas fueron completamente exitosas. No se detectaron errores en las historias de usuario desarrolladas y todos los componentes creados funciones ya que redirigen y se comportan como lo esperado. Si bien en algunas pruebas se utilizaron tiempos de espera, estos fueron breves, lo que demuestra que la aplicación responde de manera eficiente al presentar y renderizar la información al cliente.
 
