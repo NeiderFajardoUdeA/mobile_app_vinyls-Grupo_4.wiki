@@ -70,5 +70,138 @@ En el siguiente [enlace](https://uniandes-my.sharepoint.com/:v:/g/personal/d_and
 
 Como se evidenció en los videos, tanto las pruebas manuales como las automatizadas fueron completamente exitosas. No se detectaron errores en las historias de usuario desarrolladas y todos los componentes creados funciones ya que redirigen y se comportan como lo esperado. Si bien en algunas pruebas se utilizaron tiempos de espera, estos fueron breves, lo que demuestra que la aplicación responde de manera eficiente al presentar y renderizar la información al cliente.
 
+# Micro-optimizaciones aplicadas en la aplicación móvil
+
+Durante el desarrollo y mantenimiento de nuestra aplicación móvil nativa, se realizaron diversas micro-optimizaciones enfocadas en mejorar el rendimiento, reducir el consumo de recursos y mantener una base de código limpia y eficiente. A continuación, se detallan las principales mejoras implementadas:
+
+---
+
+## 1. Optimización de `RecyclerView` con `DiffUtil`
+
+En los adaptadores de las entidades **Álbum**, **Artista** y **Coleccionista**, se detectó el uso ineficiente de `notifyDataSetChanged()`, lo que provocaba el redibujado completo de la lista sin ningún tipo de discriminación. Esto afectaba negativamente el rendimiento, especialmente en listas con gran volumen de datos.
+
+Para solucionarlo, se implementó una clase personalizada utilizando `DiffUtil.Callback`, permitiendo detectar con precisión los elementos que realmente cambiaron. Esta lógica fue integrada directamente en el *setter* de la lista, logrando así actualizaciones más eficientes y fluidas.
+
+```kotlin
+var albums: List<Album> = emptyList()
+    set(value) {
+        val diffCallback = AlbumDiffCallback(field, value)
+        val diffResult = DiffUtil.calculateDiff(diffCallback)
+        field = value
+        diffResult.dispatchUpdatesTo(this)
+    }
+```
+
+Clase auxiliar `DiffUtil.Callback`:
+
+```
+class AlbumDiffCallback(
+    private val oldList: List<Album>,
+    private val newList: List<Album>
+) : DiffUtil.Callback() {
+
+    override fun getOldListSize(): Int = oldList.size
+
+    override fun getNewListSize(): Int = newList.size
+
+    override fun areItemsTheSame(oldItemPosition: Int, newItemPosition: Int): Boolean {
+        return oldList[oldItemPosition].albumId == newList[newItemPosition].albumId
+    }
+
+    override fun areContentsTheSame(oldItemPosition: Int, newItemPosition: Int): Boolean {
+        return oldList[oldItemPosition] == newList[newItemPosition]
+    }
+}
+```
+
+---
+
+## 2. Reducción de *Overdraw*
+
+Se identificó un problema de *overdraw* en el archivo `home_fragment.xml`, donde se estaban pintando múltiples capas del mismo color de fondo, forzando el uso innecesario de GPU y batería.
+
+Se eliminó el atributo:
+
+```xml
+android:background="#F4F4F3"
+```
+
+Y se reemplazó agregando lo siguiente en el archivo `themes.xml`:
+
+```xml
+<item name="android:windowBackground">#F4F4F3</item>
+```
+
+---
+
+## 3. Simplificación del árbol de vistas
+
+En los fragmentos de Álbumes, Artistas y Coleccionistas, se eliminó un `FrameLayout` innecesario que encapsulaba un `LinearLayout`. Esta simplificación redujo la complejidad del renderizado y mejoró el rendimiento visual.
+
+---
+
+## 4. Eliminación de recursos no utilizados
+
+Usando Android Lint, se eliminaron recursos innecesarios como imágenes, archivos XML y cadenas sin referencias. Además, se removieron importaciones y variables declaradas pero no utilizadas, incluyendo aquellas escritas dentro de ciclos. Esto contribuyó a reducir el tamaño del APK y mejorar la mantenibilidad.
+
+---
+
+## 5. Manejo de caché local con Room
+
+Se implementó una estrategia de almacenamiento en caché utilizando **Room** y **SQLite**, lo que permite operar sin conexión y disminuir el uso de red innecesario.
+
+Ejemplo de entidad `Album`:
+
+```
+@Entity(tableName = "albums_table")
+data class Album(
+    @PrimaryKey val albumId: Int,
+    val name: String,
+    val cover: String,
+    val releaseDate: String,
+    val description: String,
+    val genre: String,
+    val recordLabel: String
+)
+```
+
+Interfaz DAO:
+
+```
+@Dao
+interface ArtistsDao {
+    @Query("SELECT * FROM artists_table")
+    fun getArtists(): List<Artist>
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insert(artist: Artist)
+
+    @Query("DELETE FROM artists_table")
+    suspend fun deleteAll(): Int
+}
+```
+
+Lógica en el *repository* para gestionar datos remotos y locales:
+
+```
+class AlbumRepository(val application: Application, private val albumsDao: AlbumsDao) {
+    suspend fun refreshData(): List<Album> {
+        val cm = application.baseContext.getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
+
+        return if (cm.activeNetworkInfo?.isConnected == true) {
+            try {
+                val remoteAlbums = AlbumServiceAdapter.getInstance(application).getAlbums()
+                remoteAlbums.forEach { album -> albumsDao.insert(album) }
+                remoteAlbums
+            } catch (e: Exception) {
+                albumsDao.getAlbums()
+            }
+        } else {
+            albumsDao.getAlbums()
+        }
+    }
+}
+```
+
 # Archivo APK
 A continuación, se adjunta el enlace para descargar el APK de la aplicación: [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/d_andrades_uniandes_edu_co/EZlP45JB8KREvHfkZtUdDT4Bj-djwnwib9fmL_zXa2MKAQ)
