@@ -87,3 +87,14 @@ Como se evidenció en los videos, tanto las pruebas manuales como las automatiza
 
 # Archivo APK
 A continuación, se adjunta el enlace para descargar el APK de la aplicación: [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/d_andrades_uniandes_edu_co/EZlP45JB8KREvHfkZtUdDT4Bj-djwnwib9fmL_zXa2MKAQ)
+
+# Retrospectiva Sprint I
+A continuación, se adjunta el enlace de la retrospectiva del Sprint I: [Retrospectiva](https://miro.com/app/board/uXjVI7RbEo8=/?share_link_id=532354766486)
+
+# Velocidad y Estimación Sprint I
+A continuación, se muestra la gráfica de velocidad de la iteración I. Se asume que 1PHU = 1 Hora de trabajo:
+![imagen](https://github.com/user-attachments/assets/950b1649-b64c-4ff2-b227-7772964ef547)
+
+Como se observa en la gráfica de velocidad, la primera semana del Sprint I fue más lenta en comparación con la línea teórica. Esto se debe a que el equipo estaba en proceso de aprendizaje e implementación de los patrones de diseño definidos para la aplicación. Además, fue necesario familiarizarse con Android Studio y el lenguaje Kotlin, lo cual implicó un inicio más pausado y sin avances significativos. Posteriormente, durante la Semana Santa no se realizaron actividades, lo que también impactó en el ritmo de desarrollo. Finalmente, dado que las historias de usuario estaban relacionadas —Consultar catálogo de álbumes y Consultar información detallada de un álbum—, cuando se completó el desarrollo del listado, el equipo encargado de la vista de detalle ya contaba con una base para avanzar. Esto permitió que la segunda semana se ejecutara con mayor agilidad, situándose por debajo del tiempo estimado teórico.
+
+
