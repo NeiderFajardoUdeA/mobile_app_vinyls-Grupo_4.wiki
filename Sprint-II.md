@@ -122,13 +122,13 @@ Se identificó un problema de *overdraw* en el archivo `home_fragment.xml`, dond
 
 Se eliminó el atributo:
 
-```xml
+```
 android:background="#F4F4F3"
 ```
 
 Y se reemplazó agregando lo siguiente en el archivo `themes.xml`:
 
-```xml
+```
 <item name="android:windowBackground">#F4F4F3</item>
 ```
 
@@ -136,13 +136,53 @@ Y se reemplazó agregando lo siguiente en el archivo `themes.xml`:
 
 ## 3. Simplificación del árbol de vistas
 
-En los fragmentos de Álbumes, Artistas y Coleccionistas, se eliminó un `FrameLayout` innecesario que encapsulaba un `LinearLayout`. Esta simplificación redujo la complejidad del renderizado y mejoró el rendimiento visual.
+En los fragmentos de Álbumes, Artistas y Coleccionistas, se eliminó un `FrameLayout` innecesario que encapsulaba un `LinearLayout`. Esta simplificación redujo la complejidad del renderizado y mejoró el rendimiento visual. Se cambió esto:
 
+```
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ui.AlbumFragment"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+```
+Por lo siguiente:
+
+```
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".ui.AlbumFragment">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+```
 ---
 
 ## 4. Eliminación de recursos no utilizados
 
 Usando Android Lint, se eliminaron recursos innecesarios como imágenes, archivos XML y cadenas sin referencias. Además, se removieron importaciones y variables declaradas pero no utilizadas, incluyendo aquellas escritas dentro de ciclos. Esto contribuyó a reducir el tamaño del APK y mejorar la mantenibilidad.
+
+![imagen](https://github.com/user-attachments/assets/b290b208-35f0-4163-8d79-71e03b6a7a1f)
+
 
 ---
 
