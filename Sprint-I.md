@@ -85,6 +85,53 @@ Para las pruebas automatizadas se presenta un video el cual muestra la ejecució
 
 Como se evidenció en los videos, tanto las pruebas manuales como las automatizadas fueron completamente exitosas. No se detectaron errores en las historias de usuario desarrolladas y todos los componentes creados funciones ya que redirigen y se comportan como lo esperado. Si bien en algunas pruebas se utilizaron tiempos de espera, estos fueron breves, lo que demuestra que la aplicación responde de manera eficiente al presentar y renderizar la información al cliente.
 
+# Perfilamiento de la app 
+
+## Información del ejercicio:
+
+Para el ejercicio de perfilamiento en el sprint 2 se utilizaron 3 dispositivos: 
+•	Huawei Nova Y91 sistema operativo EMUI 14.2.0
+•	Galaxy A35 5G con sistema operativo Android V14
+•	Huawei Y9 Prime 2019 sistema operativo EMUI 12.0
+
+En cada dispositivo se ejecutaron los siguientes pasos
+1.	Espera al despliegue del home
+2.	Presionar el botón Albumes
+3.	Buscar un álbum (con la barra de búsqueda)
+4.	Presionar en el álbum encontrado
+5.	Esperar el despliegue del detalle del álbum
+6.	Volver al listado de álbumes con el ícono volver (parte superior)
+7.	Abrir un segundo álbum (el primero que aparezca en el listado después de volver)
+8.	Esperar que se despliegue el detalle del segundo álbum
+9.	Desplazarse hacia el botón volver (parte inferior)
+10.	Presionar el botón volver 
+11.	Presionar el icono volver para regresar al Home
+
+## Resultados Del Perfilamiento:
+
+### Dispositivo 1.  Huawei Nova Y91 sistema operativo EMUI 14.2.0
+
+**Uso de CPU y memoria**
+Se observa un uso de memoria promedio de 180 MB y un uso de CPU promedio del 10%. Con picos cercanos al 20% de la aplicación. Los picos de procesamiento se dan durante actividades de espera entre las interacciones del usuario (es decir cuando se espera que se pinten los elementos de las vistas tanto de la lista álbum como del detalle). Se observan 2 eventos de garbage colection durante la ejecución
+
+![image](https://github.com/user-attachments/assets/18ea1960-aedf-4ca5-a720-251df03bf15f)
+
+***Uso de Red***
+Se observa un uso de red de máximo 1 kb/s. Con tres momentos de tráfico. El tráfico corresponde al despliegue del listado de álbumes. No hay tráfico de red al desplegar la vista principal lo cual es lógico porque los recursos están almacenados localmente. Tampoco hay tráfico de red al momento de desplegar la vista detalle de un álbum lo cual también es consistente con la arquitectura pues al momento de desplegar el detalle del objeto la información del mismo ya se encuentra en la memoria local (fue consultada a través del repositorio para desplegar el listado) 
+
+![image](https://github.com/user-attachments/assets/b6d42b35-0fdb-4053-8910-0493d9fd51b9)
+
+ 
+
+### Nota: Uso de Batería: 
+La versión utilizada de Android Studio refleja la información de batería más que uso de energía de la aplicación. En la información se muestra: La capacidad (% disponible), la carga (velocidad de carga) y la variación medida en microamperios. 
+Como todos los ejercicios de perfilamiento se realizaron con el dispositivo conectado a carga (vía USB) no es posible sacar conclusiones del consumo de la aplicación de forma individual. Sin embargo se dejan las evidencias del ejercicio.
+ 
+![image](https://github.com/user-attachments/assets/6ed45147-44ab-4065-9e7b-916d04ce935f)
+![image](https://github.com/user-attachments/assets/e313ca07-609e-4da0-9d05-d042e1ded00f)
+![image](https://github.com/user-attachments/assets/22772698-b598-4b72-aa91-6a89ed48f6f3)
+
+
 # Archivo APK
 A continuación, se adjunta el enlace para descargar el APK de la aplicación: [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/d_andrades_uniandes_edu_co/EZlP45JB8KREvHfkZtUdDT4Bj-djwnwib9fmL_zXa2MKAQ)
 
