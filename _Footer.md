@@ -1,0 +1,1 @@
+Revisar esta sección [Sprint II](https://github.com/NeiderFajardoUdeA/mobile_app_vinyls-Grupo_4/wiki/Sprint-II)
