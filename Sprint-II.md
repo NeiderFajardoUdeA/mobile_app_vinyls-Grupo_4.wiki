@@ -2,13 +2,13 @@
 
 ## Modelo de Datos
 Acá se presenta el diagrama de datos:
-![Arquitectura-Clases drawio](https://github.com/user-attachments/assets/f480027b-ada0-4d25-b6c3-61b27e6a2557)
+![Arquitectura-Clases drawio](https://github.com/user-attachments/assets/1b3af1fb-7603-41e8-9c16-43e1d5fb5333)
 
 ## Diagramas de paquetes
 
 Se propone una arquitectura por capas siguiendo el patrón MVVM, como se muestra en el siguiente diagrama: 
 
-![Arquitectura-Paquetes drawio (1)](https://github.com/user-attachments/assets/08a7129b-e268-4d1b-b9d8-5ce09c57ed31)
+![Arquitectura-Paquetes drawio](https://github.com/user-attachments/assets/e2c18e6d-ca1b-4ce7-82d0-d02fad6f0e33)
 
 ### Capa de Vistas
 
