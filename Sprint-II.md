@@ -47,7 +47,7 @@ Dicha estructura tiene un directorio `src/main/java/com/moviles/vinilos` que fue
 
 # Estrategia de pruebas
 
-La estrategia de pruebas está en el siguiente documento: [estrategia_pruebas.pdf]()
+La estrategia de pruebas está en el siguiente documento: [estrategia_pruebas.pdf](https://github.com/user-attachments/files/20153045/estrategia_pruebas.pdf)
 
 # Resultados Estrategia de pruebas
 Para las pruebas manuales, la aplicación se desplegó localmente y se ejecutaron los escenarios completos de forma manual. En cuanto a las pruebas automatizadas, se utilizó JUnit junto con Espresso, siguiendo los patrones de diseño Page Object y la estructura Given-When-Then.
