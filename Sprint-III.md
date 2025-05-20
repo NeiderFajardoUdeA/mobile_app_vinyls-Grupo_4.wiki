@@ -64,6 +64,7 @@ A continuación, se adjunta el enlace para descargar el APK de la aplicación: [
 
 # Velocidad y Estimación Sprint II
 A continuación, se muestra la gráfica de velocidad de la iteración II. Se asume que 1PHU = 1 Hora de trabajo:
+
 ![imagen](https://github.com/user-attachments/assets/cf294bc5-365b-48ea-9c5c-43cf01c83335)
 
 
