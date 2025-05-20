@@ -61,3 +61,8 @@ Durante el desarrollo y mantenimiento de nuestra aplicación móvil nativa, se r
 
 # Archivo APK
 A continuación, se adjunta el enlace para descargar el APK de la aplicación: [APK]()
+
+# Velocidad y Estimación Sprint II
+A continuación, se muestra la gráfica de velocidad de la iteración II. Se asume que 1PHU = 1 Hora de trabajo:
+
+
