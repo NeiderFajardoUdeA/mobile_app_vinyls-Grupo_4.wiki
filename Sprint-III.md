@@ -88,6 +88,78 @@ Usando Android Lint, se eliminaron recursos innecesarios como imágenes, archivo
 
 ---
 
+# Prácticas para mejorar consumo de memoria
+
+Para optimizar el consumo de memoria, se realizaron dos acciones fundamentales. La primera consistió en eliminar variables declaradas dentro de ciclos, y la segunda, en remover librerías importadas que no estaban siendo utilizadas.
+
+## 1. Funciones sin variables internas en ciclos
+
+En este caso las funciones de `getAlbums()`, `getArtists()` y `getCollectors()` fueron diseñadas de manera que no se declararan múltiples variables dentro de los ciclos. Esta práctica busca reducir la presión sobre el garbage collector, mejorando así la eficiencia en la gestión de memoria. A continuación, se presentan las funciones correspondientes:
+```
+suspend fun getAlbums() = suspendCoroutine<List<Album>>{ cont->
+        requestQueue.add(getRequest("albums",
+            { response ->
+                val resp = JSONArray(response)
+                val list = mutableListOf<Album>()
+                for (i in 0 until resp.length()) {
+                    val item = resp.getJSONObject(i)
+                    val tracks = mutableListOf<Track>()
+                    for (j in 0 until item.getJSONArray("tracks").length()) {
+                        val track = item.getJSONArray("tracks").getJSONObject(j)
+                        tracks.add(Track(id = track.getInt("id"), name = track.getString("name"), duration = track.getString("duration")))
+                    }
+                    list.add(i, Album(albumId = item.getInt("id"),name = item.getString("name"), cover = item.getString("cover"), recordLabel = item.getString("recordLabel"), releaseDate = item.getString("releaseDate"), genre = item.getString("genre"), description = item.getString("description"), tracks = tracks))
+                }
+                cont.resume(list)
+            },
+            {
+                cont.resumeWithException(it)
+            }))
+    }
+```
+```
+suspend fun getArtists() = suspendCoroutine<List<Artist>>{ cont->
+        requestQueue.add(getRequest("musicians",
+            { response ->
+                val resp = JSONArray(response)
+                val list = mutableListOf<Artist>()
+                for (i in 0 until resp.length()) {
+                    val item = resp.getJSONObject(i)
+                    list.add(i, Artist(artistId = item.getInt("id"), name = item.getString("name"), image = item.getString("image"), description = item.getString("description"), birthDate = item.getString("birthDate")))
+                }
+                cont.resume(list)
+            },
+            {
+                cont.resumeWithException(it)
+            }))
+    }
+```
+```
+suspend fun getCollectors() = suspendCoroutine<List<Collector>>{ cont->
+        requestQueue.add(getRequest("collectors",
+            { response ->
+                val resp = JSONArray(response)
+                val list = mutableListOf<Collector>()
+                for (i in 0 until resp.length()) {
+                    val item = resp.getJSONObject(i)
+                    list.add(i, Collector(collectorId = item.getInt("id"), name = item.getString("name"), email = item.getString("email"), telephone = item.getString("telephone")))
+                }
+                cont.resume(list)
+            },
+            {
+                cont.resumeWithException(it as VolleyError)
+            }))
+    }
+```
+## 2. Eliminar de librerías no utilizadas
+
+Se identificaron diversos scripts que importaban librerías que no estaban siendo utilizadas. Estas importaciones innecesarias fueron eliminadas con el fin de optimizar el consumo de memoria. Al reducir la carga de dependencias, el sistema puede utilizar los recursos de manera más eficiente, destinándolos únicamente a los componentes realmente necesarios en tiempo de ejecución.
+
+![imagen](https://github.com/user-attachments/assets/24ea2afb-c4c3-40c7-94d0-d16fe8bf6e05)
+![imagen](https://github.com/user-attachments/assets/39e6872e-e169-4734-96d5-bbfd95acedbc)
+![imagen](https://github.com/user-attachments/assets/b9b87502-ba21-404a-9f14-f9e8cecf7ad5)
+![imagen](https://github.com/user-attachments/assets/37e9c5b8-3c69-48fd-9ad2-bd9f53f5e8a3)
+
 # Prácticas para evitar ARNs
 
 Para los llamados de red en el service adapter de Álbumes, se implementaron nuevas funciones destinadas a enviar información al backend. En particular, se añadieron las funciones `createAlbum` y `addTrack`. Estas funciones fueron desarrolladas utilizando corrutinas, lo que permite realizar las llamadas al backend en hilos distintos al hilo principal (main thread), evitando así su bloqueo. De esta forma, se reduce el riesgo de errores del tipo ANR (Application Not Responding).
