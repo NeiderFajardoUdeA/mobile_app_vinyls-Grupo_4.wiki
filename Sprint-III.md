@@ -87,6 +87,79 @@ Usando Android Lint, se eliminaron recursos innecesarios como imágenes, archivo
 ![imagen](https://github.com/user-attachments/assets/240640d3-fc9d-46e9-a03d-4773bd968c0f)
 
 ---
+
+# Prácticas para evitar ARNs
+
+Para los llamados de red en el service adapter de Álbumes, se implementaron nuevas funciones destinadas a enviar información al backend. En particular, se añadieron las funciones `createAlbum` y `addTrack`. Estas funciones fueron desarrolladas utilizando corrutinas, lo que permite realizar las llamadas al backend en hilos distintos al hilo principal (main thread), evitando así su bloqueo. De esta forma, se reduce el riesgo de errores del tipo ANR (Application Not Responding).
+
+Adicionalmente, en el `ViewModel` se definió el constructor necesario para la ejecución de las corrutinas. A continuación, se presenta la función implementada junto con su correspondiente uso en el `ViewModel`, donde se evidencia la inclusión del constructor que habilita el manejo asincrónico de estas operaciones.
+
+## 1. CreateAlbum Service Adapter
+```
+suspend fun createAlbum(body: JSONObject): JSONObject = suspendCoroutine { cont ->
+        val request = postrequest(
+            "albums",
+            body,
+            { response ->
+                cont.resume(response)
+            },
+            { error ->
+                cont.resumeWithException(error)
+            }
+        )
+        requestQueue.add(request)
+    }
+```
+## 1.1 CreateAlbum ViewModel
+```
+fun createAlbum(postParams: Map<String, String>) {
+        viewModelScope.launch {
+            try {
+                val json = JSONObject(postParams)
+                albumsRepository.createAlbum(json)
+                _albumCreated.postValue(true)
+            } catch (e: Exception) {
+                _albumCreated.postValue(false)
+            }
+        }
+    }
+```
+## 2. AddTrack Service Adapter
+```
+suspend fun addTrack(albumId: Int, track: Track) = suspendCoroutine<Unit> { cont ->
+        val body = "{ \"name\": \"${track.name}\", \"duration\": \"${track.duration}\" }"
+        try {
+            requestQueue.add(
+                postRequest("albums/$albumId/tracks", body,
+                    { response ->
+                        cont.resume(Unit)
+                        Log.d("AlbumServiceAdapter", "addTrack: $response")
+                    },
+                    {
+                        cont.resumeWithException(it)
+                    })
+            )
+        } catch (e: Exception) {
+            cont.resumeWithException(e)
+            Log.e("AlbumServiceAdapter", "Error adding track: ${e.message}", e)
+        }
+    }
+```
+## 2.1 AddTrack ViewModel
+```
+// Function to add a new track to an album
+    fun addTrackToAlbum(albumId: Int, trackName: String, trackDuration: String) {
+        viewModelScope.launch(Dispatchers.IO) {
+            val album = _albums.value?.find { it.albumId == albumId }
+            if (album != null) {
+                val newTrack = Track(name = trackName, duration = trackDuration)
+                album.tracks.add(newTrack)
+                albumsRepository.addTrackToAlbum(albumId, newTrack)
+            }
+        }
+    }
+```
+
 # Perfilamiento de la app 
 
 # Archivo APK
