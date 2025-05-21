@@ -30,7 +30,7 @@ Durante este Sprint la capa de Vista-Modelo no presenta cambios dado que las exi
 
 ### Capa Modelo
 
-En la capa Modelos, los repositorios ya creados siguen siendo útiles, no hubo necesidad de crear nada nuevo, y en los existentes se añadió la lógica necesaria para la implementación de CreateAlbum, AlbumsTracks y CreateTrack.
+En la capa Modelo, los repositorios ya creados siguen siendo útiles, no hubo necesidad de crear nada nuevo, y en los existentes se añadió la lógica necesaria para la implementación de CreateAlbum, AlbumsTracks y CreateTrack.
 
 ## Diagrama de componentes
 ![Arquitectura-Componentes drawio](https://github.com/user-attachments/assets/83877398-90de-4910-be53-013f3074a916)
@@ -43,12 +43,19 @@ Dicha estructura tiene un directorio `src/main/java/com/moviles/vinilos` que fue
 
 ![image](https://github.com/user-attachments/assets/944ce7c2-c816-4c81-ae83-1467078a6fde)
 
-
 # Estrategia de pruebas
 
 La estrategia de pruebas está en el siguiente documento: [estrategia_pruebas.pdf]()
 
 # Resultados Estrategia de pruebas
+
+# Velocidad y Estimación Sprint II
+A continuación, se muestra la gráfica de velocidad de la iteración II. Se asume que 1PHU = 1 Hora de trabajo:
+
+![imagen](https://github.com/user-attachments/assets/cf294bc5-365b-48ea-9c5c-43cf01c83335)
+
+
+Al inicio del sprint, se evidenció un ritmo de trabajo más lento de lo esperado, debido a la necesidad de migrar múltiples funciones desarrolladas en el Sprint I, incorporando corrutinas para permitir la ejecución de tareas en hilos en segundo plano y mejorar así el consumo de memoria. Este proceso implicó una revisión exhaustiva del código existente, incluyendo optimizaciones en bucles y estructuras de control, lo que contribuyó a un arranque pausado. Sin embargo, una vez completada esta fase técnica, el equipo logró acelerar significativamente su rendimiento a partir de la segunda semana. La experiencia acumulada en la implementación de historias de usuario del Sprint I facilitó el desarrollo de funcionalidades en este sprint, permitiendo incluso adelantar tareas planificadas para el Sprint III, como la funcionalidad de detallado de coleccionistas. A pesar de que el análisis de perfilamiento y la aplicación de micro-optimizaciones representaban un reto nuevo para el equipo, estos fueron abordados con eficacia, manteniendo una buena velocidad de desarrollo, lo cual se ve reflejado en la finalización exitosa del sprint.
 
 # Micro-optimizaciones aplicadas en la aplicación móvil
 
@@ -60,13 +67,3 @@ Durante el desarrollo y mantenimiento de nuestra aplicación móvil nativa, se r
 
 # Archivo APK
 A continuación, se adjunta el enlace para descargar el APK de la aplicación: [APK]()
-
-# Velocidad y Estimación Sprint II
-A continuación, se muestra la gráfica de velocidad de la iteración II. Se asume que 1PHU = 1 Hora de trabajo:
-
-![imagen](https://github.com/user-attachments/assets/cf294bc5-365b-48ea-9c5c-43cf01c83335)
-
-
-Al inicio del sprint, se evidenció un ritmo de trabajo más lento de lo esperado, debido a la necesidad de migrar múltiples funciones desarrolladas en el Sprint I, incorporando corrutinas para permitir la ejecución de tareas en hilos en segundo plano y mejorar así el consumo de memoria. Este proceso implicó una revisión exhaustiva del código existente, incluyendo optimizaciones en bucles y estructuras de control, lo que contribuyó a un arranque pausado. Sin embargo, una vez completada esta fase técnica, el equipo logró acelerar significativamente su rendimiento a partir de la segunda semana. La experiencia acumulada en la implementación de historias de usuario del Sprint I facilitó el desarrollo de funcionalidades en este sprint, permitiendo incluso adelantar tareas planificadas para el Sprint III, como la funcionalidad de detallado de coleccionistas. A pesar de que el análisis de perfilamiento y la aplicación de micro-optimizaciones representaban un reto nuevo para el equipo, estos fueron abordados con eficacia, manteniendo una buena velocidad de desarrollo, lo cual se ve reflejado en la finalización exitosa del sprint.
-
-
