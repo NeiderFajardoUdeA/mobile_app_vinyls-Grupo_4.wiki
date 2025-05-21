@@ -10,7 +10,6 @@ Se propone una arquitectura por capas siguiendo el patrón MVVM, como se muestra
 
 ![Arquitectura-Paquetes drawio](https://github.com/user-attachments/assets/77703df4-0622-4a46-a0b5-80f5259df71e)
 
-
 ### Capa de Vistas
 
 Siguiendo la lógica de arquitectura propuesta durante el sprint II, se añadieron los fragmentos y actividades para la creación de un álbum, tracks de un álbum y creación de un track.
@@ -59,7 +58,26 @@ Al inicio del sprint, se evidenció un ritmo de trabajo más lento de lo esperad
 
 # Micro-optimizaciones aplicadas en la aplicación móvil
 
-Durante el desarrollo y mantenimiento de nuestra aplicación móvil nativa, se realizaron diversas micro-optimizaciones enfocadas en mejorar el rendimiento, reducir el consumo de recursos y mantener una base de código limpia y eficiente. A continuación, se detallan las principales mejoras implementadas:
+Durante el desarrollo y mantenimiento de nuestra aplicación móvil nativa, se realizaron diversas micro-optimizaciones enfocadas en mejorar el rendimiento, reducir el consumo de recursos y mantener una base de código limpia y eficiente en el Sprint III. A continuación, se detallan las principales mejoras implementadas luego de ejecutar el lint de Android:
+
+![imagen](https://github.com/user-attachments/assets/ebb0050c-d9d1-42c3-9612-969ea7ddf608)
+
+---
+## 1. Reducción de *Overdraw*
+
+Se identificó un problema de *overdraw* en los archivos `create_album.xml` y `create_track.xml`, donde se estaban pintando múltiples capas del mismo color de fondo, forzando el uso innecesario de GPU y batería.
+
+Se eliminó el atributo:
+
+```
+android:background="#FAFAFA"
+```
+
+Y las vistas del create_album y create_track van a utilizar el Bsckground definido en el archivo `themes.xml`:
+
+```
+<item name="android:windowBackground">#F4F4F3</item>
+```
 
 ---
 
