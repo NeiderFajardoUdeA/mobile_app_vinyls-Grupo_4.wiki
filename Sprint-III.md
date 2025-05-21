@@ -73,14 +73,20 @@ Se eliminó el atributo:
 android:background="#FAFAFA"
 ```
 
-Y las vistas del create_album y create_track van a utilizar el Bsckground definido en el archivo `themes.xml`:
+Y las vistas del `create_album` y `create_track` van a utilizar el Background definido en el archivo `themes.xml`:
 
 ```
 <item name="android:windowBackground">#F4F4F3</item>
 ```
 
 ---
+## 2. Eliminación de recursos no utilizados
 
+Usando Android Lint, se eliminaron recursos innecesarios como imágenes, archivos XML y cadenas sin referencias. Además, se removieron importaciones y variables declaradas pero no utilizadas, incluyendo aquellas escritas dentro de ciclos. Esto contribuyó a reducir el tamaño del APK y mejorar la mantenibilidad.
+
+![imagen](https://github.com/user-attachments/assets/240640d3-fc9d-46e9-a03d-4773bd968c0f)
+
+---
 # Perfilamiento de la app 
 
 # Archivo APK
