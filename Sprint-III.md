@@ -13,26 +13,24 @@ Se propone una arquitectura por capas siguiendo el patrón MVVM, como se muestra
 
 ### Capa de Vistas
 
-Siguiendo la lógica de arquitectura propuesta durante el sprint I, se replicó el patrón de componentes Activity ListaAlbum y Fragments AlbumList y AlbumDetail. Tanto para el listado de artistas como para el de coleccionistas, como se muestra en el diagrama anterior. 
+Siguiendo la lógica de arquitectura propuesta durante el sprint II, se añadieron los fragmentos y actividades para la creación de un álbum, tracks de un álbum y creación de un track.
 
 En ese orden de ideas, los componentes construidos durante este sprint son: 
 
-- Activity ListArtist
-- Fragment ArtistList
-- Fragment ArtistDetail
-- Activity ListCollectors
-- Fragment CollectorsList
-- Fragment CollectorDetail
-
-*Nota: la funcionalidad Detalle Coleccionista corresponde al Sprint III sin embargo, teniendo en cuenta la estructura de paquetes que se está manejando, el Fragment correspondiente se incluyó dentro de este sprint.* 
+- Activity CreateAlbum
+- Fragment CreateAlbum
+- Activity AlbumsTracks
+- Fragment AlbumsTracks
+- Activity CreateTrack
+- Fragment CreateTrack
 
 ### Capa Vista-Modelo
 
-Durante este Sprint se construyen los componentes ArtistViewModel y CollectorViewmodel, siguiendo la misma lógica vista-modelo que se trabajó para la construcción de la funcionalidad de álbumes en el sprint I.
+Durante este Sprint la capa de Vista-Modelo no presenta cambios dado que las existentes son suficientes para seguir conectando la Vista con el Modelo.
 
 ### Capa Modelo
 
-Se incluyen las clases Artista y Coleccionista dentro del modelo lógico de la aplicación, Así como su implementación lógica en la capa repositorio con las clases ArtistRepository y CollectorRepository.
+En la capa Modelos, los repositorios ya creados siguen siendo útiles, no hubo necesidad de crear nada nuevo, y en los existentes se añadió la lógica necesaria para la implementación de CreateAlbum, AlbumsTracks y CreateTrack.
 
 ## Diagrama de componentes
 ![Arquitectura-Componentes drawio](https://github.com/user-attachments/assets/83877398-90de-4910-be53-013f3074a916)
