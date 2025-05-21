@@ -8,7 +8,8 @@ Acá se presenta el diagrama de datos:
 
 Se propone una arquitectura por capas siguiendo el patrón MVVM, como se muestra en el siguiente diagrama: 
 
-![Arquitectura-Paquetes drawio](https://github.com/user-attachments/assets/e2c18e6d-ca1b-4ce7-82d0-d02fad6f0e33)
+![Arquitectura-Paquetes drawio](https://github.com/user-attachments/assets/77703df4-0622-4a46-a0b5-80f5259df71e)
+
 
 ### Capa de Vistas
 
