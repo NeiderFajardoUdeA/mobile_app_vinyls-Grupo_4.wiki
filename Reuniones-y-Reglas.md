@@ -9,7 +9,7 @@
 | Semana V | https://uniandes-my.sharepoint.com/:v:/g/personal/d_andrades_uniandes_edu_co/EWqVbQvgf6ZOoz1DlfXmXRIBGnVlpaC8keJxlZwAB8YsYg | Jueves 2:00 - 4:00 pm | 
 | Semana VI | https://uniandes-my.sharepoint.com/:v:/g/personal/d_andrades_uniandes_edu_co/EewZLlIpg6RAvvx04HNrJJMBciRlbFekHAwY7BJqhV6x-A | Jueves 8:00 - 9:30 pm |
 | Semana VII | https://uniandes-my.sharepoint.com/:v:/g/personal/d_andrades_uniandes_edu_co/EQCjODyxe1pJqUtEYE9CJvMBvuMFEJpNb71jVeYseyl-1A | Viernes 7:30 - 9:30 pm |
-| Semana VIII |  | Miércoles 7:30 - 8:30 pm |
+| Semana VIII | https://uniandes-my.sharepoint.com/:v:/g/personal/d_andrades_uniandes_edu_co/EUMvz1nkD1ZMqxUUkuY28HsBQIe0G2UgU8A4QOiqzgmXnA | Miércoles 8:00 - 11:00 pm |
 
 ### Reglas de trabajo
 | Link |
