@@ -78,25 +78,25 @@ Como se evidenció en los videos, tanto las pruebas manuales como las automatiza
 
 ## 1. Análisis de ejecución de Monkey sobre la app com.moviles.vinilos
 
-Para la ejecución del Monkey sobre la app, el comando ejecutado fue: [**_adb shell monkey_**](https://developer.android.com/studio/test/monkey) el cual se utilizó para realizar una prueba de eventos aleatorios sobre la aplicación com.moviles.vinilos. A continuación, se detallan los parámetros utilizados:
+Para la ejecución del Monkey sobre la app, el comando ejecutado fue: **_adb shell monkey_** el cual se utilizó para realizar una prueba de eventos aleatorios sobre la aplicación com.moviles.vinilos. A continuación, se detallan los parámetros utilizados:
 
 | Parámetro | Descripción |
 | --- | --- |
-| \-p | Restringe Monkey a una sola app específica, en este caso com.moviles.vinilos. |
-| \--ignore-crashes | Si la app crashea, el Monkey no se detiene y sigue generando eventos. |
-| \--ignore-timeouts | Si la app se presenta ANR (Application Not Responding), el Monkey no se detiene y sigue generando eventos. |
-| \--monitor-native-crashes | El Monkey detecta y reporta fallos nativos (por ejemplo, errores en código C/C++ con JNI), además de los crashes normales de Java/Kotlin. |
-| \--throttle | Se definió un throttle de 300 ms para que la ejecución sea más visible y realista. |
-| \-v -v | Controla el nivel de verbosidad para mostrar más detalles de los eventos individuales enviados. Nivel de verbosidad 2. |
+| `-p` | Restringe Monkey a una sola app específica, en este caso com.moviles.vinilos. |
+| `--ignore-crashes` | Si la app crashea, el Monkey no se detiene y sigue generando eventos. |
+| `--ignore-timeouts` | Si la app se presenta ANR (Application Not Responding), el Monkey no se detiene y sigue generando eventos. |
+| `--monitor-native-crashes` | El Monkey detecta y reporta fallos nativos (por ejemplo, errores en código C/C++ con JNI), además de los crashes normales de Java/Kotlin. |
+| `--throttle` | Se definió un throttle de 300 ms para que la ejecución sea más visible y realista. |
+| `-v -v` | Controla el nivel de verbosidad para mostrar más detalles de los eventos individuales enviados. Nivel de verbosidad 2. |
 | Cantidad de eventos | La cantidad usada fue de 10.000 para correr el Monkey por un tiempo de aproximadamente 20 minutos. |
 
 Durante la ejecución, Monkey generó una amplia variedad de eventos, incluyendo toques táctiles, pulsaciones de teclas, movimientos de trackball y acciones como rotaciones de pantalla. La aplicación respondió de forma adecuada a todos estos estímulos a lo largo de la sesión, sin presentar interrupciones significativas. Además, Monkey interactuó con todas las opciones disponibles en la aplicación nativa, como el botón del menú, las secciones _CrearTrack_, _VerTracks_ y _CrearÁlbumes_, la navegación por los detalles de Álbumes, Artistas y Coleccionistas, así como con las barras de búsqueda de cada componente.
 
-Cabe destacar que Monkey respetó correctamente la restricción de ejecución impuesta, limitándose al paquete especificado (com.moviles.vinilos) sin desviar la interacción hacia otras aplicaciones del sistema. Aunque se detectaron intentos de lanzar apps externas como YouTube, Calendario o Gmail, todos fueron bloqueados exitosamente, lo que confirma el comportamiento esperado y el correcto aislamiento de la prueba sobre la aplicación objetivo. Esto se evidencia en el siguiente mensaje del log incluido en el reporte: **_Rejecting start of Intent ... com.google.android.youtube_**.
+Cabe destacar que Monkey respetó correctamente la restricción de ejecución impuesta, limitándose al paquete especificado (com.moviles.vinilos) sin desviar la interacción hacia otras aplicaciones del sistema. Aunque se detectaron intentos de lanzar apps externas como YouTube, Calendario o Gmail, todos fueron bloqueados exitosamente, lo que confirma el comportamiento esperado y el correcto aislamiento de la prueba sobre la aplicación objetivo. Esto se evidencia en el siguiente mensaje del log incluido en el reporte: `_Rejecting start of Intent ... com.google.android.youtube_`.
 
-En cuanto a los errores detectados, se identificaron principalmente dos tipos: permisos denegados y fallos nativos (_tombstones_). El primero se manifestó con el siguiente mensaje de error: **_Got IOException performing flip java.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)._** Este tipo de error es común en entornos de emulación, ya que ciertas operaciones —como la simulación de teclado físico o el volteo de pantalla (_flip screen_)— están restringidas por permisos del sistema.
+En cuanto a los errores detectados, se identificaron principalmente dos tipos: permisos denegados y fallos nativos (_tombstones_). El primero se manifestó con el siguiente mensaje de error: `_Got IOException performing flip java.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)._` Este tipo de error es común en entornos de emulación, ya que ciertas operaciones —como la simulación de teclado físico o el volteo de pantalla (_flip screen_)— están restringidas por permisos del sistema.
 
-El segundo error correspondió a un fallo nativo, evidenciado por el mensaje: **_\*\* New tombstone found: /data/tombstones/tombstone_00_**. Este tipo de error indica que el proceso experimentó fallos graves relacionados con código nativo (C/C++ o JNI), los cuales no son visibles en el _stacktrace_ de Java. Tales fallos pueden afectar negativamente la estabilidad general de la aplicación.
+El segundo error correspondió a un fallo nativo, evidenciado por el mensaje: `_New tombstone found: /data/tombstones/tombstone_00_`. Este tipo de error indica que el proceso experimentó fallos graves relacionados con código nativo (C/C++ o JNI), los cuales no son visibles en el _stacktrace_ de Java. Tales fallos pueden afectar negativamente la estabilidad general de la aplicación.
 
 La prueba de Monkey reveló que la aplicación com.moviles.vinilos es capaz de mantenerse activa ante una carga considerable de eventos aleatorios, aproximadamente 10,000, lo que indica una buena resistencia general. No obstante, durante la prueba se detectaron fallos a nivel nativo, lo que sugiere la presencia de errores en componentes desarrollados con código JNI o NDK, los cuales deben ser analizados con mayor profundidad. A pesar de estos incidentes, el flujo de navegación de la aplicación se mantuvo estable, respondiendo adecuadamente a los estímulos simulados por Monkey. Esto sugiere que, aunque la interfaz y la lógica de alto nivel presentan un comportamiento confiable, es necesario revisar con atención los módulos que interactúan con código nativo para garantizar la robustez del sistema completo.
 
