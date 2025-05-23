@@ -102,6 +102,42 @@ La prueba de Monkey reveló que la aplicación com.moviles.vinilos es capaz de m
 
 Por último, en el siguiente [enlace](https://uniandes-my.sharepoint.com/:v:/g/personal/d_andrades_uniandes_edu_co/EZsOUWgpyRtEk-Tc5hwqeOMBFzd9xaL3tSoOkAp1zWsRKQ) se encuentra el video de Monkey y en el siguiente [enlace](https://uniandes-my.sharepoint.com/:t:/g/personal/d_andrades_uniandes_edu_co/EZLJElv-uKNGtGTk5ZIeYpwBkqcnVBIcQNpVmfN20vlB7Q) se encuentran los logs arrojados por la prueba.
 
+## 2. Análisis de ejecución de prueba de exploración sistemática sobre la app com.moviles.vinilos
+
+Para la ejecución de la prueba de exploración sistemática, se cargó en Firebase el mismo archivo APK utilizado previamente en la prueba con Monkey. La prueba se ejecutó sobre un dispositivo virtual Pixel 5, con nivel de API 30.
+
+A continuación, se detallan los principales problemas detectados durante esta prueba:
+
+| **Interfaz/Clase y Método** | **Descripción** |
+|-----------------------------|------------------|
+| `Lcom/android/org/conscrypt/ConscryptEngineSocket;->setUseSessionTickets(Z)V` | Establece si se deben usar tickets de sesión TLS. No forma parte del SDK oficial. |
+| `Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V` | Asocia un nombre de host con el socket TLS para SNI (Server Name Indication). |
+| `Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B` | Recupera el protocolo negociado usando ALPN (Application-Layer Protocol Negotiation). |
+| `Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V` | Activa/desactiva el uso de session tickets para TLS. Similar al primero, pero en otra clase. |
+| `Lcom/android/org/conscrypt/AbstractConscryptSocket;->getAlpnSelectedProtocol()[B` | Versión abstracta del método que recupera el protocolo ALPN negociado. |
+| `Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V` | Establece los protocolos compatibles para negociación ALPN. |
+| `Lcom/android/org/conscrypt/ConscryptEngineSocket;->setHostname(Ljava/lang/String;)V` | Similar a `setHostname` en `OpenSSLSocketImpl`, pero en un socket basado en `SSLEngine`. |
+| `Lcom/android/org/conscrypt/AbstractConscryptSocket;->setUseSessionTickets(Z)V` | Método abstracto para habilitar session tickets TLS. |
+| `Ldalvik/system/CloseGuard;->open(Ljava/lang/String;)V` | Método usado para rastrear recursos que deben cerrarse. Interno de Android, no parte del SDK. |
+| `Ldalvik/system/CloseGuard;->warnIfOpen()V` | Muestra una advertencia si un recurso no se ha cerrado correctamente. |
+| `Lcom/android/org/conscrypt/AbstractConscryptSocket;->setAlpnProtocols([B)V` | Método abstracto para establecer protocolos ALPN. |
+| `Ldalvik/system/CloseGuard;->get()Ldalvik/system/CloseGuard;` | Obtiene una instancia de `CloseGuard`, clase interna para depuración de fugas de recursos. |
+| `Lcom/android/org/conscrypt/AbstractConscryptSocket;->setHostname(Ljava/lang/String;)V` | Método abstracto para asignar el hostname a un socket TLS. |
+
+La prueba Robo realizada en Firebase Test Lab detectó el uso de 13 interfaces internas del sistema Android que no forman parte del SDK oficial, muchas de las cuales están relacionadas con la biblioteca Conscrypt para manejo de conexiones TLS seguras y CloseGuard para manejo interno de recursos. Estas interfaces se consideran no seguras ni compatibles con versiones recientes de Android (desde Android P en adelante), lo que podría causar fallas de compatibilidad, errores de ejecución, o rechazo en Google Play. Se recomienda reemplazar estas dependencias por alternativas públicas del SDK oficial o revisar la biblioteca que está incluyendo Conscrypt de manera directa o transitiva.
+
+Dentro de la prueba, también se realizó un análisis de rendimiento donde se midió consumo de CPU, Memoria y Red como se detalla a continuación:
+
+![imagen](https://github.com/user-attachments/assets/570184c5-8220-42d5-8e0f-b74f7dd6bdcc)
+
+Durante la prueba automatizada realizada en Firebase Test Lab, se observó que la aplicación presentó un comportamiento estable en términos de consumo de recursos. El uso de CPU se mantuvo mayormente por debajo del 10%, con algunos picos temporales al inicio, lo cual es normal durante la inicialización y exploración automática del flujo de la app. En cuanto al uso de memoria, la aplicación mostró un crecimiento progresivo hasta alcanzar aproximadamente 200 MB, con algunas caídas controladas que indican la ejecución adecuada del recolector de basura. Al finalizar la prueba, el consumo de memoria cae abruptamente a cero, reflejando el cierre del entorno de ejecución. No se detectó tráfico de red significativo durante la prueba. En conjunto, los resultados indican que la app se comporta de manera eficiente durante su ejecución.
+
+Por último, se presentan las capturas de pantalla realizadas por Test Lab, el gráfico de rastreo y el video de la prueba en el siguiente [enlace](https://uniandes-my.sharepoint.com/:f:/g/personal/d_andrades_uniandes_edu_co/Eirgfxa_GeNFvaGPhnDU5hEBE8MFQrbzjtW3oFpi4g8CXQ).
+
+# Perfilamiento de la app 
+
+# Análisis accesibilidad de la app 
+
 # Velocidad y Estimación Sprint II
 A continuación, se muestra la gráfica de velocidad de la iteración II. Se asume que 1PHU = 1 Hora de trabajo:
 
@@ -285,8 +321,6 @@ suspend fun addTrack(albumId: Int, track: Track) = suspendCoroutine<Unit> { cont
         }
     }
 ```
-
-# Perfilamiento de la app 
 
 # Archivo APK
 A continuación, se adjunta el enlace para descargar el APK de la aplicación: [APK]()
