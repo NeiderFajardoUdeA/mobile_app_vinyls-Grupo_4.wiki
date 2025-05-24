@@ -70,7 +70,7 @@ Para la suite de pruebas desarrollada, el objetivo principal fue validar la func
 
 - En el siguiente [enlace](https://uniandes-my.sharepoint.com/:v:/g/personal/d_andrades_uniandes_edu_co/EQEUtC35vglGq1xT4nQueV8BhyCPJBBAjMF09Rwz_6Xtcg) se encuentran los videos de las pruebas automatizadas para la semana cuatro que corresponden a los escenarios E00025 – E00029.
 
-- En el siguiente [enlace]() se encuentran los videos de las pruebas automatizadas para la semana cuatro que corresponden a los escenarios E00030 – E00033.
+- En el siguiente [enlace](https://uniandes-my.sharepoint.com/:v:/r/personal/d_andrades_uniandes_edu_co/Documents/moviles/sprint_III/E00030%20-%20E00033.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HcmnRF) se encuentran los videos de las pruebas automatizadas para la semana cuatro que corresponden a los escenarios E00030 – E00033.
 
 Como se evidenció en los videos, tanto las pruebas manuales como las automatizadas fueron completamente exitosas. No se detectaron errores en las historias de usuario desarrolladas y todos los componentes creados funciones ya que redirigen y se comportan como lo esperado. Si bien en algunas pruebas se utilizaron tiempos de espera, estos fueron breves, lo que demuestra que la aplicación responde de manera eficiente al presentar y renderizar la información al cliente.
 
