@@ -136,6 +136,83 @@ Por último, se presentan las capturas de pantalla realizadas por Test Lab, el g
 
 # Perfilamiento de la app 
 
+## Información del ejercicio:
+
+Para el ejercicio de perfilamiento en el sprint 3 se utilizaron 3 dispositivos: 
+•	Huawei Nova Y91 sistema operativo EMUI 14.2.0
+•	Galaxy A35 5G con sistema operativo Android V14
+•	Huawei Y9 Prime 2019 sistema operativo EMUI 12.0
+
+En cada dispositivo se ejecutaron los siguientes pasos.
+1.	Espera al despliegue del home
+2.	Presionar el botón Albumes
+3.	Buscar un álbum (con la barra de búsqueda)
+4.	Presionar en el álbum encontrado
+5.	Esperar el despliegue del detalle del álbum
+6.	Volver al listado de álbumes con el ícono volver (parte superior)
+7.	Abrir un segundo álbum (el primero que aparezca en el listado después de volver)
+8.	Esperar que se despliegue el detalle del segundo álbum
+9.	Desplazarse hacia el botón volver (parte inferior)
+10.	Presionar el botón volver 
+11.	Presionar el icono volver para regresar al Home
+
+**Nota:** el sprint 3 habilita nuevas funcionalidades para el usuario, sin embargo se optó por seguir el mismo patrón de actividades elegido para el perfilamiento de la app en el sprint2, para poder apreciar las diferencias en el rendimiento de la app.
+
+## Resultados Del Perfilamiento:
+
+### Tiempo de Instalación.
+
+Lo primero que hay que destacar es que durante este ejercicio de perfilamiento, el tiempo de instalación de la app en los dispositivos de prueba fue significativamente menor (entre 20 y 36 segundos) que durante el sprint 2 (entre 1:10 y 2:00 minutos) 
+
+![image](https://github.com/user-attachments/assets/a7783d47-e2dc-4a50-8697-aa2cddb0349e)
+
+
+### Dispositivo 1.  Huawei Nova Y91 sistema operativo EMUI 14.2.0
+
+**Uso de CPU y memoria:**
+Se observa un uso de memoria promedio de 160 MB y un uso de CPU promedio del 10%. En este dispositivo se pudo apreciar la mayor ganancia de eficiencia en uso de memoria con respecto al sprint 2. Pues en promedio se utilizan 20MB menos durante las pruebas.
+
+![image](https://github.com/user-attachments/assets/5ee2be1f-8262-4961-83a6-f8a6f7e6287a)
+
+
+**Uso de Red:**
+Se observa un uso de red de máximo 1 kb/s. Con tres momentos de tráfico. El tráfico corresponde al despliegue del listado de álbumes. Este es exactamente el mismo patrón identificado durante el sprint 2 lo cual es consistente pues no hubo cambios en la arquitectura relacionados con la consulta de la base.
+
+![image](https://github.com/user-attachments/assets/26db95c9-b611-42af-8f83-811d7e135cad)
+
+### Dispositivo 2. Galaxy A35 5G con sistema operativo Android V14
+
+**Uso de CPU y memoria:**
+Se observa un uso de memoria promedio de 120 MB y un uso de CPU promedio del 5%. Este patrón es muy similar al identificado durante el sprint 2. Este equipo, al ser más eficiente desde un principio presenta ganancias más moderadas de eficiencia con el ejercicio de optimización. Se dan picos de uso de memoria más notables durante las iteraciones del usuario. 
+
+![image](https://github.com/user-attachments/assets/cb86fa5c-db5a-4f4d-aea5-6fb5b11e5cc5)
+
+**Uso de Red:**
+En términos generales se observa el mismo patrón, pero se observa en esta ocasión un pico de consumo más moderado (1,5kb contra 2,5kb en el sprint 2)
+
+![image](https://github.com/user-attachments/assets/69abbc22-b943-427e-9990-4c2f44f0e71b)
+
+### Dispositivo 3. Huawei Y9 Prime 2019 sistema operativo EMUI 12.0
+
+**Uso de CPU y memoria:**
+Este equipo (es el más antiguo de los 3) presenta un pequeño incremento en el uso de memoria con respecto al ejercicio en el sprint 2. Pasando de 50 MB de uso promedio a 60 MB de uso promedio. El uso de CPU se mantiene consistente.
+![image](https://github.com/user-attachments/assets/40a82f66-891f-4642-ad2e-09d4b34526c4)
+
+**Uso de Red:**
+Para este sprint se normalizó el uso de red de este dispositivo que presentaba picos de 8kb/s, pasando a 1,5 kb/s al igual que los otros dispositivos utilizados para las pruebas. 
+
+![image](https://github.com/user-attachments/assets/02a1e3fa-aa01-4394-9a73-0e654a7dfb3b)
+
+
+### Nota: Uso de Batería: 
+La versión utilizada de Android Studio refleja la información de batería más que uso de energía de la aplicación. En la información se muestra: La capacidad (% disponible), la carga (velocidad de carga) y la variación medida en microamperios. 
+Como todos los ejercicios de perfilamiento se realizaron con el dispositivo conectado a carga (vía USB) no es posible sacar conclusiones del consumo de la aplicación de forma individual. Sin embargo, al igual que en sprint anterior, se dejan las evidencias del ejercicio.
+ 
+![image](https://github.com/user-attachments/assets/5ea5c073-a8cb-4e51-b180-174ab3033e6b)
+![image](https://github.com/user-attachments/assets/ed9b303d-8e42-4c8f-8800-1870ac0546e2)
+![image](https://github.com/user-attachments/assets/ff954a60-a081-4b55-a2ed-e776be705341)
+
+
 # Análisis accesibilidad de la app 
 
 # Velocidad y Estimación Sprint II
