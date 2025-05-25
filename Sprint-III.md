@@ -138,10 +138,11 @@ Por último, se presentan las capturas de pantalla realizadas por Test Lab, el g
 
 ## Información del ejercicio:
 
-Para el ejercicio de perfilamiento en el sprint 3 se utilizaron 3 dispositivos: 
-•	Huawei Nova Y91 sistema operativo EMUI 14.2.0
-•	Galaxy A35 5G con sistema operativo Android V14
-•	Huawei Y9 Prime 2019 sistema operativo EMUI 12.0
+Para el ejercicio de perfilamiento en el sprint 3 se utilizaron 3 dispositivos:
+
+- Huawei Nova Y91 sistema operativo EMUI 14.2.0
+- Galaxy A35 5G con sistema operativo Android V14
+- Huawei Y9 Prime 2019 sistema operativo EMUI 12.0
 
 En cada dispositivo se ejecutaron los siguientes pasos.
 1.	Espera al despliegue del home
