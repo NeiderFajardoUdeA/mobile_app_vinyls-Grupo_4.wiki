@@ -400,5 +400,10 @@ suspend fun addTrack(albumId: Int, track: Track) = suspendCoroutine<Unit> { cont
     }
 ```
 
+# Retrospectiva Sprint II
+
+A continuación, se adjunta el enlace de la retrospectiva del Sprint II: [Retrospectiva](https://miro.com/app/board/uXjVI7RbEo8=/?share_link_id=532354766486)
+
+
 # Archivo APK
-A continuación, se adjunta el enlace para descargar el APK de la aplicación: [APK]()
+A continuación, se adjunta el enlace para descargar el APK de la aplicación: [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/d_andrades_uniandes_edu_co/ETTB7mHvogtNo_apHCI6hNQBnlQyY7-OSRVvQQ7XjWsKTA)
