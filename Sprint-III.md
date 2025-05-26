@@ -219,7 +219,7 @@ Como todos los ejercicios de perfilamiento se realizaron con el dispositivo cone
 En la presente sección, se hará una revisión del análisis de accesibilidad realizado a las diferentes vistas de la aplicación desarrollada en el proyecto. 
 Se hará mención de los ajustes realizados a las diferentes pantallas para cumplir con todas las recomendaciones de accesibilidad dadas por la aplicación **Prueba de accesibilidad**.
 
-Todos los ajustes de accesibilidad se pueden ver en el siguiente PR: ![Pull request de accesibilidad](https://github.com/NeiderFajardoUdeA/mobile_app_vinyls-Grupo_4/pull/72)
+Todos los ajustes de accesibilidad se pueden ver en el siguiente PR: [Pull request de accesibilidad](https://github.com/NeiderFajardoUdeA/mobile_app_vinyls-Grupo_4/pull/72)
 
 El objetivo general de los ajustes, es que al realizar un análisis de una de las vistas de la aplicación, se nos muestre el siguiente mensaje:
 
