@@ -219,17 +219,22 @@ Como todos los ejercicios de perfilamiento se realizaron con el dispositivo cone
 En la presente sección, se hará una revisión del análisis de accesibilidad realizado a las diferentes vistas de la aplicación desarrollada en el proyecto. 
 Se hará mención de los ajustes realizados a las diferentes pantallas para cumplir con todas las recomendaciones de accesibilidad dadas por la aplicación **Prueba de accesibilidad**.
 
-Todos los ajustes de accesibilidad se pueden ver en el siguiente PR: [Pull request de accesibilidad](https://github.com/NeiderFajardoUdeA/mobile_app_vinyls-Grupo_4/pull/72)
+Todos los ajustes de accesibilidad se pueden ver en el siguiente PR: [Pull request de accesibilidad]
+
+(https://github.com/NeiderFajardoUdeA/mobile_app_vinyls-Grupo_4/pull/72)
 
 El objetivo general de los ajustes, es que al realizar un análisis de una de las vistas de la aplicación, se nos muestre el siguiente mensaje:
+
 ![image](https://github.com/user-attachments/assets/2bcc614f-0062-4bf2-813a-e7cbfaf2fba8)
 
 En la anterior imagen, la aplicación de accesibilidad indica que no se encontró ninguna recomendación para mejorar la accesibilidad de la aplicación desarrollada.
 
 - Mejorar el contraste entre los elementos de la aplicación: Se identificó como una recomendación clave la necesidad de incrementar el contraste entre los diferentes elementos de la interfaz. Esta medida facilita la interacción para personas con visión reducida, asegurando que los contenidos sean más legibles y accesibles para todos los usuarios. En la primera versión de la aplicación se tenía una paleta de colores que no favorecía el contraste, por lo que fue necesario escoger un nuevo color para favorecer el contraste.
+
 ![image](https://github.com/user-attachments/assets/ffcd29b9-c2f5-47dd-a858-e1093831ec0a)
 
 Para lo anterior, se hizo el cambio de color de todos los elementos que no tenía un contraste suficiente, el cual es de 4.50:1:
+
 ![image](https://github.com/user-attachments/assets/235c5394-ea24-4ddf-bdce-680b974d0902)
 
 - Agregar descripciones a las imágenes: Se añadió una descripción a todas las imágenes presentes en la aplicación, incluyendo aquellas que se cargan de forma dinámica desde el Backend. Esto permite que las imágenes sean identificadas y leídas correctamente por las aplicaciones de asistencia para accesibilidad, mejorando la experiencia para personas con discapacidad visual.
